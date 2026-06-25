@@ -426,19 +426,62 @@ export default function App() {
           <div className="hero-text-delay2" style={{
             display: "flex",
             alignItems: "center",
+            justifyContent: "space-between",
             gap: 14,
             paddingTop: 20,
             borderTop: "1px solid rgba(255,255,255,0.1)",
+            flexWrap: "wrap",
           }}>
-            <div className="hero-avatar-wrap">
-              <img src="/profile.png" alt="Raihan Syaputra Fikri" className="hero-avatar-img" />
-            </div>
-            <div>
-              <div style={{ fontFamily: "Inter, sans-serif", color: "white", fontWeight: 600, fontSize: 14 }}>
-                Raihan Syaputra Fikri · NIM 23051204057
+            {/* Author info */}
+            <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+              <div className="hero-avatar-wrap">
+                <img src="/profile.png" alt="Raihan Syaputra Fikri" className="hero-avatar-img" />
               </div>
-              <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(255,255,255,0.5)", fontSize: 12 }}>
-                S1 Teknik Informatika, Fakultas Teknik — Universitas Negeri Surabaya
+              <div>
+                <div style={{ fontFamily: "Inter, sans-serif", color: "white", fontWeight: 600, fontSize: 14 }}>
+                  Raihan Syaputra Fikri · NIM 23051204057
+                </div>
+                <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(255,255,255,0.5)", fontSize: 12 }}>
+                  S1 Teknik Informatika, Fakultas Teknik — Universitas Negeri Surabaya
+                </div>
+              </div>
+            </div>
+            {/* Institution Logos */}
+            <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+              <div style={{
+                background: "rgba(255,255,255,0.08)",
+                backdropFilter: "blur(8px)",
+                border: "1px solid rgba(255,255,255,0.15)",
+                borderRadius: 10,
+                padding: "6px 12px",
+                display: "flex",
+                alignItems: "center",
+                gap: 8,
+              }}>
+                <img
+                  src="/logo_unesa.png"
+                  alt="Logo UNESA"
+                  style={{ height: 32, width: "auto", objectFit: "contain", filter: "brightness(0) invert(1)" }}
+                />
+                <span style={{ fontFamily: "Inter, sans-serif", color: "rgba(255,255,255,0.7)", fontSize: 10, fontWeight: 600, letterSpacing: 0.5 }}>UNESA</span>
+              </div>
+              <div style={{ color: "rgba(255,255,255,0.2)", fontSize: 16 }}>×</div>
+              <div style={{
+                background: "rgba(255,255,255,0.08)",
+                backdropFilter: "blur(8px)",
+                border: "1px solid rgba(255,255,255,0.15)",
+                borderRadius: 10,
+                padding: "6px 12px",
+                display: "flex",
+                alignItems: "center",
+                gap: 8,
+              }}>
+                <img
+                  src="/logo_pu.png"
+                  alt="Logo Kementerian PUPR"
+                  style={{ height: 32, width: "auto", objectFit: "contain", filter: "brightness(0) invert(1)" }}
+                />
+                <span style={{ fontFamily: "Inter, sans-serif", color: "rgba(255,255,255,0.7)", fontSize: 10, fontWeight: 600, letterSpacing: 0.5 }}>Kemen. PUPR</span>
               </div>
             </div>
           </div>
@@ -451,6 +494,58 @@ export default function App() {
 
           {/* ARTICLE BODY */}
           <article style={{ flex: 1, minWidth: 0 }}>
+
+            {/* INSTITUTION LOGO BANNER */}
+            <div style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 20,
+              background: "linear-gradient(135deg, #F8FAFF 0%, #EEF4FF 100%)",
+              border: "1px solid #E2EBF9",
+              borderRadius: 14,
+              padding: "16px 24px",
+              marginBottom: 32,
+              flexWrap: "wrap",
+            }}>
+              {/* UNESA */}
+              <div style={{ display: "flex", alignItems: "center", gap: 12, flex: 1, minWidth: 180 }}>
+                <div style={{
+                  width: 56, height: 56,
+                  background: "white",
+                  borderRadius: 12,
+                  display: "flex", alignItems: "center", justifyContent: "center",
+                  boxShadow: "0 2px 8px rgba(0,0,0,0.08)",
+                  flexShrink: 0,
+                  padding: 4,
+                }}>
+                  <img src="/logo_unesa.png" alt="Logo UNESA" style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+                </div>
+                <div>
+                  <div style={{ fontFamily: "Inter, sans-serif", fontSize: 11, fontWeight: 700, color: NAVY, letterSpacing: 0.5, textTransform: "uppercase" }}>Universitas Negeri Surabaya</div>
+                  <div style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#6B7280", marginTop: 1 }}>Fakultas Teknik · S1 Teknik Informatika</div>
+                </div>
+              </div>
+              {/* Divider */}
+              <div style={{ width: 1, height: 40, background: "#D1DBF0", flexShrink: 0 }} />
+              {/* PUPR */}
+              <div style={{ display: "flex", alignItems: "center", gap: 12, flex: 1, minWidth: 180 }}>
+                <div style={{
+                  width: 56, height: 56,
+                  background: "white",
+                  borderRadius: 12,
+                  display: "flex", alignItems: "center", justifyContent: "center",
+                  boxShadow: "0 2px 8px rgba(0,0,0,0.08)",
+                  flexShrink: 0,
+                  padding: 4,
+                }}>
+                  <img src="/logo_pu.png" alt="Logo Kementerian PUPR" style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+                </div>
+                <div>
+                  <div style={{ fontFamily: "Inter, sans-serif", fontSize: 11, fontWeight: 700, color: NAVY, letterSpacing: 0.5, textTransform: "uppercase" }}>Kementerian PUPR</div>
+                  <div style={{ fontFamily: "Inter, sans-serif", fontSize: 11, color: "#6B7280", marginTop: 1 }}>BBWS Brantas · Divisi PPID</div>
+                </div>
+              </div>
+            </div>
 
             {/* TECH STACK TAGS */}
             <div style={{ marginBottom: 32 }}>
